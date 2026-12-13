@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "limiara-api",
+  "main": "backend/storage.js",
+  "compatibility_date": "2026-12-13",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "limiara-demo",
+      "database_id": "4dbbcb02-03e5-4f57-bf2e-ddcca2a70993"
+    }
+  ]
+}
